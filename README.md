@@ -113,5 +113,6 @@ Incluye validaciones, manejo de errores y pruebas automatizadas (unitarias e int
 * Repositorios usados:
 
     * Backend: este repositorio
-    * Frontend: repositorio de Maquetado/Svelte del TP
+    * Frontend Svelte para Admin del restaurante: https://github.com/CaroVillalba/algoQuePedir-frontend-svelte
+    * Frontend React para clientes: https://github.com/CaroVillalba/algoQuePedir-frontend-react
 
